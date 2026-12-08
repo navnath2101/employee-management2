@@ -1,0 +1,14 @@
+
+{
+  "name": "employee-management",
+  "version": "1.0.0",
+  "description": "Employee Management CI/CD learning project",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --check server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
